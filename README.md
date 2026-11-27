@@ -1,10 +1,11 @@
 <h1 align="left">Hi 👋, I'm John Paul Elias</h1>
 
 <p align="left">
-  <b>Software Engineer specializing in scalable backend systems, data pipelines, and production AI infrastructure.
+  <b>Software Engineer specializing in scalable backend systems, AI automation workflows, data pipelines, and production AI infrastructure.</b>
 </p>
 
 <p align="left">
+  <a href="https://github.com/jaypiasco/cre-agent" target="_blank"><img src="https://img.shields.io/badge/Featured%20Project-CRE--Agent-0ea5e9?style=for-the-badge&logo=fastapi&logoColor=white" alt="CRE-Agent"/></a>
   <a href="https://fablemotion.me" target="_blank"><img src="https://img.shields.io/badge/Featured%20Project-FableMotion-6366f1?style=for-the-badge&logo=google&logoColor=white" alt="FableMotion"/></a>
   <a href="https://ecopoints.org" target="_blank"><img src="https://img.shields.io/badge/Capstone-EcoPoints-10b981?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="EcoPoints"/></a>
 </p>
@@ -12,6 +13,19 @@
 ---
 
 ## 🚀 Featured Projects
+
+### 🏢 [CRE-Agent — Automated Commercial Real Estate Invoice & GL Coding Pipeline](https://github.com/jaypiasco/cre-agent)
+*Nov 2026*
+> An end-to-end AI automation workflow for Commercial Real Estate Accounts Payable—extracting vendor PDF invoices, enforcing deterministic arithmetic gates, and gating Yardi batch exports behind Human-in-the-Loop (HITL) approval.
+
+- **Cost-Aware Multimodal Routing:** Built a tiered PDF ingestion pipeline that routes text-based invoices to fast structured extraction and automatically escalates scanned/image-only PDFs to Vision mode via PyMuPDF PNG rendering across Gemini, OpenAI, Anthropic, and offline mock providers.
+- **Deterministic Math & Validation Gates:** Enforced `Decimal` arithmetic checks (`quantity * unit_price == line_total` and grand total reconciliation within `±$0.02`), required-field validation, and a `90%` confidence threshold to flag discrepancies before ledger entry.
+- **HITL Workbench & Yardi Export:** Engineered a Next.js + shadcn/ui review workbench backed by FastAPI endpoints that strictly block Yardi-compatible CSV and audit JSON exports until explicit human sign-off is toggled.
+- **Observability & Golden Evals:** Instrumented Langfuse tracing with `invoice_extraction` and `gl_coding_match` generation spans (with structured local fallback) alongside a golden evaluation harness (`eval_pipeline.py`) and CI checks.
+
+*Stack: Python, FastAPI, Pydantic, PyMuPDF, Next.js, TypeScript, shadcn/ui, Langfuse, Docker, GitHub Actions*
+
+---
 
 ### 🎬 [FableMotion — Autonomous AI Video Generation Platform](https://github.com/jaypiasco/fable-motion-showcase)
 *Aug 2026 – Sep 2026* • [Website](https://fablemotion.me)
@@ -40,9 +54,10 @@
 
 ## 🛠️ Languages & Tools
 
-### 🧠 AI, Computer Vision & Generative Media
+### 🧠 AI, Automation & Computer Vision
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/AI_Automation-0EA5E9?style=for-the-badge&logo=automattic&logoColor=white" alt="AI Automation"/>
   <img src="https://img.shields.io/badge/Generative_AI_Pipelines-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" alt="Generative AI"/>
   <img src="https://img.shields.io/badge/Langfuse_LLMOps-000000?style=for-the-badge&logo=target&logoColor=white" alt="Langfuse"/>
   <img src="https://img.shields.io/badge/YOLOv11-00FFFF?style=for-the-badge&logo=looker&logoColor=black" alt="YOLO"/>
@@ -86,5 +101,5 @@
 ---
 
 <p align="left">
-  📫 <i>Actively open to full-time Backend and AI Systems engineering roles. Feel free to connect!</i>
+  📫 <i>Actively open to full-time Backend, AI Automation, and AI Systems engineering roles. Feel free to connect!</i>
 </p>
