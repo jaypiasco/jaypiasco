@@ -5,7 +5,7 @@
 </p>
 
 <p align="left">
-  <a href="https://github.com/jaypiasco/cre-agent" target="_blank"><img src="https://img.shields.io/badge/Featured%20Project-CRE--Agent-0ea5e9?style=for-the-badge&logo=fastapi&logoColor=white" alt="CRE-Agent"/></a>
+  <a href="https://cre-agent-puce.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Featured%20Project-CRE--Agent-0ea5e9?style=for-the-badge&logo=fastapi&logoColor=white" alt="CRE-Agent"/></a>
   <a href="https://fablemotion.me" target="_blank"><img src="https://img.shields.io/badge/Featured%20Project-FableMotion-6366f1?style=for-the-badge&logo=google&logoColor=white" alt="FableMotion"/></a>
   <a href="https://ecopoints.org" target="_blank"><img src="https://img.shields.io/badge/Capstone-EcoPoints-10b981?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="EcoPoints"/></a>
 </p>
@@ -15,7 +15,7 @@
 ## 🚀 Featured Projects
 
 ### 🏢 [CRE-Agent — Automated Commercial Real Estate Invoice & GL Coding Pipeline](https://github.com/jaypiasco/cre-agent)
-*Nov 2026*
+*Nov 2026* • [Website](https://cre-agent-puce.vercel.app/)
 > An end-to-end AI automation workflow for Commercial Real Estate Accounts Payable—extracting vendor PDF invoices, enforcing deterministic arithmetic gates, and gating Yardi batch exports behind Human-in-the-Loop (HITL) approval.
 
 - **Cost-Aware Multimodal Routing:** Built a tiered PDF ingestion pipeline that routes text-based invoices to fast structured extraction and automatically escalates scanned/image-only PDFs to Vision mode via PyMuPDF PNG rendering across Gemini, OpenAI, Anthropic, and offline mock providers.
