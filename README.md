@@ -1,20 +1,20 @@
-<h1 align="left">Hi 👋, I'm John Paul Elias</h1>
+<h1 align="left">Hi, I'm John Paul Elias</h1>
 
 <p align="left">
   <b>Software Engineer specializing in scalable backend systems, AI automation workflows, data pipelines, and production AI infrastructure.</b>
 </p>
 
 <p align="left">
-  <a href="https://cre-agent-puce.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Featured%20Project-CRE--Agent-0ea5e9?style=for-the-badge&logo=fastapi&logoColor=white" alt="CRE-Agent"/></a>
-  <a href="https://fablemotion.me" target="_blank"><img src="https://img.shields.io/badge/Featured%20Project-FableMotion-6366f1?style=for-the-badge&logo=google&logoColor=white" alt="FableMotion"/></a>
-  <a href="https://ecopoints.org" target="_blank"><img src="https://img.shields.io/badge/Capstone-EcoPoints-10b981?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="EcoPoints"/></a>
+  <a href="https://cre-agent-puce.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/AI%20Automation-CRE--Agent-0ea5e9?style=for-the-badge&logo=fastapi&logoColor=white" alt="CRE-Agent"/></a>
+  <a href="https://fablemotion.me" target="_blank"><img src="https://img.shields.io/badge/GenAI%20Pipeline-FableMotion-6366f1?style=for-the-badge&logo=google&logoColor=white" alt="FableMotion"/></a>
+  <a href="https://ecopoints.org" target="_blank"><img src="https://img.shields.io/badge/Edge%20AI%20%26%20IoT-EcoPoints-10b981?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="EcoPoints"/></a>
 </p>
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🏢 [CRE-Agent — Automated Commercial Real Estate Invoice & GL Coding Pipeline](https://github.com/jaypiasco/cre-agent)
+### [CRE-Agent — Automated Commercial Real Estate Invoice & GL Coding Pipeline](https://github.com/jaypiasco/cre-agent)
 *Nov 2026* • [Website](https://cre-agent-puce.vercel.app/)
 > An end-to-end AI automation workflow for Commercial Real Estate Accounts Payable—extracting vendor PDF invoices, enforcing deterministic arithmetic gates, and gating Yardi batch exports behind Human-in-the-Loop (HITL) approval.
 
@@ -27,7 +27,7 @@
 
 ---
 
-### 🎬 [FableMotion — Autonomous AI Video Generation Platform](https://github.com/jaypiasco/fable-motion-showcase)
+### [FableMotion — Autonomous AI Video Generation Platform](https://github.com/jaypiasco/fable-motion-showcase)
 *Aug 2026 – Sep 2026* • [Website](https://fablemotion.me)
 > An end-to-end, fault-tolerant pipeline converting a single prompt into fully assembled, cross-platform distributed vertical drama videos.
 
@@ -40,7 +40,7 @@
 
 ---
 
-### ♻️ [EcoPoints — IoT-Integrated Smart Recycling Platform](https://github.com/ecopoints-team/eco-points-rpi)
+### [EcoPoints — IoT-Integrated Smart Recycling Platform](https://github.com/ecopoints-team/eco-points-rpi)
 *Nov 2025 – Jun 2026* • [Website](https://ecopoints.org)
 > Edge AI recycling kiosk powered by computer vision and hardware actuator controls.
 
@@ -52,13 +52,14 @@
 
 ---
 
-## 🛠️ Languages & Tools
+## Languages & Tools
 
-### 🧠 AI, Automation & Computer Vision
+### AI, Automation & Computer Vision
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/AI_Automation-0EA5E9?style=for-the-badge&logo=automattic&logoColor=white" alt="AI Automation"/>
-  <img src="https://img.shields.io/badge/Generative_AI_Pipelines-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" alt="Generative AI"/>
+  <img src="https://img.shields.io/badge/Multimodal_LLMs-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" alt="Multimodal LLMs"/>
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic"/>
   <img src="https://img.shields.io/badge/Langfuse_LLMOps-000000?style=for-the-badge&logo=target&logoColor=white" alt="Langfuse"/>
   <img src="https://img.shields.io/badge/YOLOv11-00FFFF?style=for-the-badge&logo=looker&logoColor=black" alt="YOLO"/>
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
@@ -66,7 +67,7 @@
   <img src="https://img.shields.io/badge/faster--whisper-FF6F00?style=for-the-badge&logo=soundcharts&logoColor=white" alt="Whisper"/>
 </p>
 
-### ⚙️ Backend, Systems & IoT
+### Backend, Systems & IoT
 <p align="left">
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
@@ -74,32 +75,36 @@
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
   <img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="WebSockets"/>
   <img src="https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberry-pi&logoColor=white" alt="Raspberry Pi"/>
-  <img src="https://img.shields.io/badge/Reverse_Proxy_(Nginx)-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx"/>
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx"/>
 </p>
 
-### 🗄️ Databases, Cloud & DevOps
+### Databases, Cloud & DevOps
 <p align="left">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
   <img src="https://img.shields.io/badge/Prisma_ORM-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white" alt="DigitalOcean"/>
   <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud"/>
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
+  <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white" alt="DigitalOcean"/>
   <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus"/>
   <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana"/>
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
 </p>
 
-### 💻 Frontend & Mobile
+### Frontend & Mobile
 <p align="left">
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js"/>
-  <img src="https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React Native"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="TailwindCSS"/>
+  <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" alt="shadcn/ui"/>
+  <img src="https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React Native"/>
   <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular"/>
 </p>
 
 ---
 
 <p align="left">
-  📫 <i>Actively open to full-time Backend, AI Automation, and AI Systems engineering roles. Feel free to connect!</i>
+  <i>Actively open to full-time Backend, AI Automation, and AI Systems engineering roles. Feel free to connect!</i>
 </p>
