@@ -1,4 +1,4 @@
-<h1 align="left">Hi, I'm John Paul Elias</h1>
+<h1 align="left">Hi 👋, I'm John Paul Elias</h1>
 
 <p align="left">
   <b>Software Engineer specializing in scalable backend systems, AI automation workflows, data pipelines, and production AI infrastructure.</b>
@@ -12,9 +12,9 @@
 
 ---
 
-## Featured Projects
+## ⭐ Featured Projects
 
-### [CRE-Agent — Automated Commercial Real Estate Invoice & GL Coding Pipeline](https://github.com/jaypiasco/cre-agent)
+### [CRE-Agent — Automated Commercial Real Estate Invoice & GL Coding Pipeline](https://github.com/jaypiasco/cre-agent) 🏢
 *Nov 2026* • [Website](https://cre-agent-puce.vercel.app/)
 > An end-to-end AI automation workflow for Commercial Real Estate Accounts Payable—extracting vendor PDF invoices, enforcing deterministic arithmetic gates, and gating Yardi batch exports behind Human-in-the-Loop (HITL) approval.
 
@@ -27,7 +27,7 @@
 
 ---
 
-### [FableMotion — Autonomous AI Video Generation Platform](https://github.com/jaypiasco/fable-motion-showcase)
+### [FableMotion — Autonomous AI Video Generation Platform](https://github.com/jaypiasco/fable-motion-showcase) 🎬
 *Aug 2026 – Sep 2026* • [Website](https://fablemotion.me)
 > An end-to-end, fault-tolerant pipeline converting a single prompt into fully assembled, cross-platform distributed vertical drama videos.
 
@@ -40,7 +40,7 @@
 
 ---
 
-### [EcoPoints — IoT-Integrated Smart Recycling Platform](https://github.com/ecopoints-team/eco-points-rpi)
+### [EcoPoints — IoT-Integrated Smart Recycling Platform](https://github.com/ecopoints-team/eco-points-rpi) ♻️
 *Nov 2025 – Jun 2026* • [Website](https://ecopoints.org)
 > Edge AI recycling kiosk powered by computer vision and hardware actuator controls.
 
@@ -52,7 +52,7 @@
 
 ---
 
-## Languages & Tools
+## 🛠️ Languages & Tools
 
 ### AI, Automation & Computer Vision
 <p align="left">
@@ -106,5 +106,5 @@
 ---
 
 <p align="left">
-  <i>Actively open to full-time Backend, AI Automation, and AI Systems engineering roles. Feel free to connect!</i>
+  📫 <i>Actively open to full-time Backend, AI Automation, and AI Systems engineering roles. Feel free to connect!</i>
 </p>
