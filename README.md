@@ -5,9 +5,9 @@
 </p>
 
 <p align="left">
-  <a href="https://opspilot-eight-xi.vercel.app" target="_blank"><img src="https://img.shields.io/badge/OpsPilot-f97316?style=for-the-badge&logo=langchain&logoColor=white" alt="OpsPilot"/></a>
-  <a href="https://fablemotion.me" target="_blank"><img src="https://img.shields.io/badge/FableMotion-6366f1?style=for-the-badge&logo=google&logoColor=white" alt="FableMotion"/></a>
-  <a href="https://ecopoints.org" target="_blank"><img src="https://img.shields.io/badge/EcoPoints-10b981?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="EcoPoints"/></a>
+  <a href="https://opspilot-eight-xi.vercel.app" target="_blank"><img src="https://img.shields.io/badge/AI%20Agents-OpsPilot-f97316?style=for-the-badge&logo=langchain&logoColor=white" alt="OpsPilot"/></a>
+  <a href="https://fablemotion.me" target="_blank"><img src="https://img.shields.io/badge/GenAI%20Pipeline-FableMotion-6366f1?style=for-the-badge&logo=google&logoColor=white" alt="FableMotion"/></a>
+  <a href="https://ecopoints.org" target="_blank"><img src="https://img.shields.io/badge/Edge%20AI%20%26%20IoT-EcoPoints-10b981?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="EcoPoints"/></a>
 </p>
 
 ---
