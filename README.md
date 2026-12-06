@@ -5,6 +5,7 @@
 </p>
 
 <p align="left">
+  <a href="https://opspilot-eight-xi.vercel.app" target="_blank"><img src="https://img.shields.io/badge/AI%20Agents-OpsPilot-f97316?style=for-the-badge&logo=langchain&logoColor=white" alt="OpsPilot"/></a>
   <a href="https://cre-agent-puce.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/AI%20Automation-CRE--Agent-0ea5e9?style=for-the-badge&logo=fastapi&logoColor=white" alt="CRE-Agent"/></a>
   <a href="https://fablemotion.me" target="_blank"><img src="https://img.shields.io/badge/GenAI%20Pipeline-FableMotion-6366f1?style=for-the-badge&logo=google&logoColor=white" alt="FableMotion"/></a>
   <a href="https://ecopoints.org" target="_blank"><img src="https://img.shields.io/badge/Edge%20AI%20%26%20IoT-EcoPoints-10b981?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="EcoPoints"/></a>
@@ -13,6 +14,19 @@
 ---
 
 ## ⭐ Featured Projects
+
+### [OpsPilot — Autonomous Multi-Agent Knowledge, Triage & Workflow Engine](https://github.com/jaypiasco/opspilot) 🤖
+*Dec 2026* • [Website](https://opspilot-eight-xi.vercel.app)
+> An autonomous multi-agent knowledge, triage, and workflow engine turning untrusted Slack, Telegram, email, and webhook signals into grounded RAG answers and HITL-approved Jira/CMS actions.
+
+- **Ingestion & Security Gate:** Built FastAPI webhook ingestion with HMAC/secret verification, `<3s` `202 Accepted` acknowledgement, idempotency, Presidio + regex PII/secret redaction, and `<untrusted_signal>` prompt-injection hardening.
+- **Hybrid RAG Engine:** Implemented PostgreSQL + `pgvector` HNSW + BM25/FTS retrieval with Reciprocal Rank Fusion (RRF), SQL-level tenant/RBAC filtering, and atomic document versioning.
+- **Stateful LangGraph & HITL:** Orchestrated a LangGraph Supervisor (`PostgresSaver`) with Generator + Critic loops (`≤3` iterations), shadow model runner, and `interrupt()` gates requiring operator approval in the Next.js Control Plane before executing state-mutating actions.
+- **FastMCP, n8n & Evals:** Paired least-privilege RBAC-scoped FastMCP tools with n8n SaaS workflows (Jira, HubSpot, CMS, DLQ), Langfuse tracing, golden RAG evals (`Recall@5 >= 0.85`), and a 20+ red-team injection CI suite (`100%` refusal).
+
+*Stack: Python, FastAPI, LangGraph, PostgreSQL, pgvector, FastMCP, n8n, Next.js, TypeScript, Langfuse, GitHub Actions*
+
+---
 
 ### [CRE-Agent — Automated Commercial Real Estate Invoice & GL Coding Pipeline](https://github.com/jaypiasco/cre-agent) 🏢
 *Nov 2026* • [Website](https://cre-agent-puce.vercel.app/)
@@ -58,6 +72,8 @@
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/AI_Automation-0EA5E9?style=for-the-badge&logo=automattic&logoColor=white" alt="AI Automation"/>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
   <img src="https://img.shields.io/badge/Multimodal_LLMs-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" alt="Multimodal LLMs"/>
   <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic"/>
   <img src="https://img.shields.io/badge/Langfuse_LLMOps-000000?style=for-the-badge&logo=target&logoColor=white" alt="Langfuse"/>
