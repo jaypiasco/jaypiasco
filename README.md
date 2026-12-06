@@ -6,7 +6,6 @@
 
 <p align="left">
   <a href="https://opspilot-eight-xi.vercel.app" target="_blank"><img src="https://img.shields.io/badge/OpsPilot-f97316?style=for-the-badge&logo=langchain&logoColor=white" alt="OpsPilot"/></a>
-  <a href="https://cre-agent-puce.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/CRE--Agent-0ea5e9?style=for-the-badge&logo=fastapi&logoColor=white" alt="CRE-Agent"/></a>
   <a href="https://fablemotion.me" target="_blank"><img src="https://img.shields.io/badge/FableMotion-6366f1?style=for-the-badge&logo=google&logoColor=white" alt="FableMotion"/></a>
   <a href="https://ecopoints.org" target="_blank"><img src="https://img.shields.io/badge/EcoPoints-10b981?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="EcoPoints"/></a>
 </p>
@@ -25,19 +24,6 @@
 - **FastMCP, n8n & Evals:** Paired least-privilege RBAC-scoped FastMCP tools with n8n SaaS workflows (Jira, HubSpot, CMS, DLQ), Langfuse tracing, golden RAG evals (`Recall@5 >= 0.85`), and a 20+ red-team injection CI suite (`100%` refusal).
 
 *Stack: Python, FastAPI, LangGraph, PostgreSQL, pgvector, FastMCP, n8n, Next.js, TypeScript, Langfuse, GitHub Actions*
-
----
-
-### [CRE-Agent — Automated Commercial Real Estate Invoice & GL Coding Pipeline](https://github.com/jaypiasco/cre-agent) 🏢
-*Nov 2026* • [Website](https://cre-agent-puce.vercel.app/)
-> An end-to-end AI automation workflow for Commercial Real Estate Accounts Payable—extracting vendor PDF invoices, enforcing deterministic arithmetic gates, and gating Yardi batch exports behind Human-in-the-Loop (HITL) approval.
-
-- **Cost-Aware Multimodal Routing:** Built a tiered PDF ingestion pipeline that routes text-based invoices to fast structured extraction and automatically escalates scanned/image-only PDFs to Vision mode via PyMuPDF PNG rendering across Gemini, OpenAI, Anthropic, and offline mock providers.
-- **Deterministic Math & Validation Gates:** Enforced `Decimal` arithmetic checks (`quantity * unit_price == line_total` and grand total reconciliation within `±$0.02`), required-field validation, and a `90%` confidence threshold to flag discrepancies before ledger entry.
-- **HITL Workbench & Yardi Export:** Engineered a Next.js + shadcn/ui review workbench backed by FastAPI endpoints that strictly block Yardi-compatible CSV and audit JSON exports until explicit human sign-off is toggled.
-- **Observability & Golden Evals:** Instrumented Langfuse tracing with `invoice_extraction` and `gl_coding_match` generation spans (with structured local fallback) alongside a golden evaluation harness (`eval_pipeline.py`) and CI checks.
-
-*Stack: Python, FastAPI, Pydantic, PyMuPDF, Next.js, TypeScript, shadcn/ui, Langfuse, Docker, GitHub Actions*
 
 ---
 
