@@ -5,7 +5,7 @@
 </p>
 
 <p align="left">
-  <a href="https://opspilot-eight-xi.vercel.app" target="_blank"><img src="https://img.shields.io/badge/AI%20Agents-OpsPilot-f97316?style=for-the-badge&logo=langchain&logoColor=white" alt="OpsPilot"/></a>
+  <a href="https://opspilot.fablemotion.me" target="_blank"><img src="https://img.shields.io/badge/AI%20Agents-OpsPilot-f97316?style=for-the-badge&logo=langchain&logoColor=white" alt="OpsPilot"/></a>
   <a href="https://fablemotion.me" target="_blank"><img src="https://img.shields.io/badge/GenAI%20Pipeline-FableMotion-6366f1?style=for-the-badge&logo=google&logoColor=white" alt="FableMotion"/></a>
   <a href="https://ecopoints.org" target="_blank"><img src="https://img.shields.io/badge/Edge%20AI%20%26%20IoT-EcoPoints-10b981?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="EcoPoints"/></a>
 </p>
@@ -15,15 +15,15 @@
 ## ⭐ Featured Projects
 
 ### [OpsPilot — Autonomous Multi-Agent Knowledge, Triage & Workflow Engine](https://github.com/jaypiasco/opspilot) 🤖
-*Dec 2026* • [Website](https://opspilot-eight-xi.vercel.app)
+*Dec 2026* • [Website](https://opspilot.fablemotion.me)
 > An autonomous multi-agent knowledge, triage, and workflow engine turning untrusted Slack, Telegram, email, and webhook signals into grounded RAG answers and HITL-approved Jira/CMS actions.
 
-- **Ingestion & Security Gate:** Built FastAPI webhook ingestion with HMAC/secret verification, `<3s` `202 Accepted` acknowledgement, idempotency, Presidio + regex PII/secret redaction, and `<untrusted_signal>` prompt-injection hardening.
-- **Hybrid RAG Engine:** Implemented PostgreSQL + `pgvector` HNSW + BM25/FTS retrieval with Reciprocal Rank Fusion (RRF), SQL-level tenant/RBAC filtering, and atomic document versioning.
-- **Stateful LangGraph & HITL:** Orchestrated a LangGraph Supervisor (`PostgresSaver`) with Generator + Critic loops (`≤3` iterations), shadow model runner, and `interrupt()` gates requiring operator approval in the Next.js Control Plane before executing state-mutating actions.
-- **FastMCP, n8n & Evals:** Paired least-privilege RBAC-scoped FastMCP tools with n8n SaaS workflows (Jira, HubSpot, CMS, DLQ), Langfuse tracing, golden RAG evals (`Recall@5 >= 0.85`), and a 20+ red-team injection CI suite (`100%` refusal).
+- **Ingestion & Security Gate:** Built FastAPI webhook ingestion with HMAC/secret + replay-window verification, `<3s` `202 Accepted` acknowledgement, idempotency, Presidio + regex PII/secret redaction, and `<untrusted_signal>` prompt-injection hardening.
+- **Hybrid RAG Engine:** Implemented PostgreSQL + `pgvector` HNSW + BM25/FTS retrieval with Reciprocal Rank Fusion (RRF), deterministic reranking, SQL-level tenant/RBAC filtering, and atomic document versioning.
+- **Stateful LangGraph & HITL:** Orchestrated a LangGraph Supervisor (`AsyncPostgresSaver`) with Generator + Critic loops (`≤3` iterations), shadow model runner, and `interrupt()` gates requiring operator approval in the Next.js Control Plane (Cognito Google OAuth PKCE + JWKS) before executing state-mutating actions.
+- **FastMCP, n8n, AWS CDK & Evals:** Paired private `streamable-http` FastMCP tools with n8n workflows, AWS CDK (TypeScript) IaC (ECS Fargate, ALB, private RDS PostgreSQL 17, Cloud Map, Secrets Manager, CloudWatch DLQ alarms, keyless GitHub Actions OIDC), Langfuse tracing, and CI-gated evals (86 Python tests/evals: `Recall@5 >= 0.85`, 22-payload red-team `100%` refusal; 10 CDK tests).
 
-*Stack: Python, FastAPI, LangGraph, PostgreSQL, pgvector, FastMCP, n8n, Next.js, TypeScript, Langfuse, GitHub Actions*
+*Stack: Python, FastAPI, LangGraph, PostgreSQL, pgvector, FastMCP, n8n, Next.js, TypeScript, AWS CDK, ECS Fargate, RDS, Cognito, Langfuse, GitHub Actions*
 
 ---
 
@@ -88,6 +88,7 @@
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
   <img src="https://img.shields.io/badge/Prisma_ORM-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS"/>
   <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud"/>
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
   <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white" alt="DigitalOcean"/>
